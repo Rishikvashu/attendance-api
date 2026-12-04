@@ -4,7 +4,7 @@
 // Use Declarative Pipeline for structured stages, conditions, timeouts, and post actions.
 pipeline {
     // Run on a dedicated agent with Python, Poetry, Docker, AWS CLI, Gitleaks, Trivy, SonarScanner, and Argo CD CLI.
-    agent { label 'attendance-ci' }
+    agent any
 
     // Define safe execution controls for the whole build.
     options {
