@@ -1,5 +1,5 @@
 // Load the separately configured Jenkins Shared Library; its global name must be kubeclan-ci.
-@Library('kubeclan-ci@main') _
+@Library('kubeclan-jenkins-shared-library@main') _
 
 // Use Declarative Pipeline for structured stages, conditions, timeouts, and post actions.
 pipeline {
@@ -39,9 +39,9 @@ pipeline {
     // Non-secret configuration; store all secret material in Jenkins Credentials or cloud identity.
     environment {
         // AWS region containing the target ECR repository.
-        AWS_REGION = 'ap-south-1'
+        AWS_REGION = 'ap-southeast-2'
         // Replace with the 12-digit AWS account ID that owns the ECR registry.
-        AWS_ACCOUNT_ID = '123456789012'
+        AWS_ACCOUNT_ID = '135110953020'
         // ECR repository name; create this repository before enabling image publishing.
         ECR_REPOSITORY = 'attendance-api'
         // Must exactly match the SonarQube installation name configured in Jenkins.
